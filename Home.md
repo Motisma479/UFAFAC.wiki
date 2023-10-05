@@ -1,10 +1,9 @@
-Bienvenu dans le wiki en ligne de l'application Ogma.
+# Bienvenue dans le Wiki en Ligne d'Ogma
 
-Vous trouverez ici toutes les informations concernant l'application, ainsi que des guides pour l'utiliser.
+Ce wiki en ligne vous offre un accès complet à toutes les informations relatives à l'application Ogma, ainsi que des guides pour vous aider à l'utiliser de manière efficace.
 
-## Présentation de l'application
+## Présentation de l'Application
 
-Ogma est une application de gestion de bibliothèque. Elle permet d'enregistrer, de consulter et de garder trace de tout les documents présent dans une bibliothèque.
-Afin de parvenir à cet objectif, un ensemble d'outils sont mis à la disposition de l'utilisateur afin de faciliter la gestion des documents.
-Ces outils sont documentés dans les pages de ce wiki.
-Pour naviguer à travers les différentes pages, veuillez utiliser le panneau latéral. Vous pouvez rechercher une page en utilisant la case prévue à cet effet.
+Ogma est une application de gestion de bibliothèque, conçue pour enregistrer, consulter et suivre tous les documents présents dans une bibliothèque. Pour atteindre cet objectif, Ogma met à votre disposition un ensemble d'outils puissants pour simplifier la gestion de vos documents.
+
+Toutes ces fonctionnalités et outils sont soigneusement documentés dans les pages de ce wiki. Pour explorer ces ressources et accéder à l'information dont vous avez besoin, utilisez simplement le panneau latéral de navigation. Vous pouvez également rechercher des pages spécifiques en utilisant la fonction de recherche dédiée.
