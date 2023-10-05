@@ -1,5 +1,4 @@
-# Mode de recherche
-## Différent Modes de recherche
+# Différent Modes de recherche
 * Nom
 > Recherche avec le nom du document
 * Auteurs
