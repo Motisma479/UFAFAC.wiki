@@ -1,9 +1,3 @@
-# Bienvenue dans le Wiki en Ligne d'Ogma
-
-Ce wiki en ligne vous offre un accès complet à toutes les informations relatives à l'application Ogma, ainsi que des guides pour vous aider à l'utiliser de manière efficace.
-
-## Présentation de l'Application
-
-Ogma est une application de gestion de bibliothèque, conçue pour enregistrer, consulter et suivre tous les documents présents dans une bibliothèque. Pour atteindre cet objectif, Ogma met à votre disposition un ensemble d'outils puissants pour simplifier la gestion de vos documents.
-
-Toutes ces fonctionnalités et outils sont soigneusement documentés dans les pages de ce wiki. Pour explorer ces ressources et accéder à l'information dont vous avez besoin, utilisez simplement le panneau latéral de navigation. Vous pouvez également rechercher des pages spécifiques en utilisant la fonction de recherche dédiée.
+![OGMA](https://raw.githubusercontent.com/Motisma479/UFAFAC/master/UFAFAC/Ogma.png)
+# Languages / Langues:
+### <p align="center"> [<ins>__Français__</ins>](https://github.com/Motisma479/PageTester/wiki/fr_Home) | [<ins>__English__</ins>](https://github.com/Motisma479/PageTester/wiki/en_Home)  </p>

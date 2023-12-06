@@ -1,3 +1,6 @@
+***
+## <p align="center"> [Home](https://github.com/Motisma479/UFAFAC/wiki/fr_Home) | [Ajout de document](https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document) | [Les Backups](https://github.com/Motisma479/UFAFAC/wiki/Les-Backups) | Mode de recherche | [Les Tags](https://github.com/Motisma479/UFAFAC/wiki/Les-Tags) </p>
+***
 # Modes de Recherche dans le Wiki
 
 Pour faciliter la recherche de documents, vous pouvez utiliser différents modes de recherche :

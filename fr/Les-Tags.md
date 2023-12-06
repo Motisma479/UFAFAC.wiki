@@ -1,3 +1,6 @@
+***
+## <p align="center"> [Home](https://github.com/Motisma479/UFAFAC/wiki/fr_Home) | [Ajout de document](https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document) | [Les Backups](https://github.com/Motisma479/UFAFAC/wiki/Les-Backups) | [Mode de recherche](https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche) | Les Tags </p>
+***
 # Gestion des Tags
 
 Pour gérer les tags dans l'application, suivez ces étapes simples :
