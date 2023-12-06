@@ -1,5 +1,11 @@
 ***
-## <p align="center"> [Home](https://github.com/Motisma479/UFAFAC/wiki/fr_Home) | [Ajout de document](https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document) | Les Backups | [Mode de recherche](https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche) | [Les Tags](https://github.com/Motisma479/UFAFAC/wiki/Les-Tags) </p>
+
+<h3 align="center">
+<b> 
+<a href="https://github.com/Motisma479/UFAFAC/wiki/fr_Home">Home</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document">Ajout de document</a> | Les Backups | <a href="https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche">Mode de recherche</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Tags">Les Tags</a>
+</b>
+</h3>
+
 ***
 La database de l'application (l'ensemble des données) est automatiquement sauvegardée à chaque fois qu'un document est modifié ou créé.
 Cela permet de conserver les données même en cas de fermeture prématurée de l'application.  
