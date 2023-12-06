@@ -1,5 +1,11 @@
 ***
-## <p align="center"> Home | [Ajout de document](https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document) | [Les Backups](https://github.com/Motisma479/UFAFAC/wiki/Les-Backups) | [Mode de recherche](https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche) | [Les Tags](https://github.com/Motisma479/UFAFAC/wiki/Les-Tags) </p>
+
+<h3 align="center">
+<b> 
+Home | <a href="https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document">Ajout de document</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Backups">Les Backups</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche">Mode de recherche</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Tags">Les Tags</a>
+</b>
+</h3>
+
 ***
 
 # Bienvenue dans le Wiki en Ligne d'Ogma
