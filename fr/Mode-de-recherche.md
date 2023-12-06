@@ -1,5 +1,11 @@
 ***
-## <p align="center"> [Home](https://github.com/Motisma479/UFAFAC/wiki/fr_Home) | [Ajout de document](https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document) | [Les Backups](https://github.com/Motisma479/UFAFAC/wiki/Les-Backups) | Mode de recherche | [Les Tags](https://github.com/Motisma479/UFAFAC/wiki/Les-Tags) </p>
+
+<h3 align="center">
+<b> 
+<a href="https://github.com/Motisma479/UFAFAC/wiki/fr_Home">Home</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Ajout-de-document">Ajout de document</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Backups">Les Backups</a> | Mode de recherche | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Tags">Les Tags</a>
+</b>
+</h3>
+
 ***
 # Modes de Recherche dans le Wiki
 
