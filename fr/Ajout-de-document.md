@@ -1,6 +1,13 @@
 ***
-## <p align="center"> [Home](https://github.com/Motisma479/UFAFAC/wiki/fr_Home) | Ajout de document | [Les Backups](https://github.com/Motisma479/UFAFAC/wiki/Les-Backups) | [Mode de recherche](https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche) | [Les Tags](https://github.com/Motisma479/UFAFAC/wiki/Les-Tags) </p>
+
+<h3 align="center">
+<b> 
+<a href="https://github.com/Motisma479/UFAFAC/wiki/fr_Home">Home</a> | Ajout de document | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Backups">Les Backups</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Mode-de-recherche">Mode de recherche</a> | <a href="https://github.com/Motisma479/UFAFAC/wiki/Les-Tags">Les Tags</a>
+</b>
+</h3>
+
 ***
+
 # Comment Ajouter un Document au Wiki
 
 Pour ajouter un document, suivez ces étapes simples :
